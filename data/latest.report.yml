@@ -2,99 +2,99 @@ about:
   description: "The Cloud Native Control Plane"
   license: Apache-2.0
   homepage: https://crossplane.io
-  head: 53c03a6
+  head: e2d23a4
   archived: false
   latestVersion: "v2.3.8"
   latestRelease: "v2.3.8"
   latestPrerelease: "v2.5.0-rc.1"
-  collectedAt: 2026-12-01T16:48:07Z
+  collectedAt: 2026-12-03T00:27:41Z
 timeline:
   created: 2018-09-08
-  lastCommit: 2026-11-30
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-24
   lastRelease: 2026-11-24
   lastPrerelease: 2026-11-18
 popularity:
-  star: 12287
+  star: 12297
   watcher: 147
-  fork: 1310
+  fork: 1311
   release: 191
-  contributor: 303
-  pullRequest: 4968
-  issue: 2708
+  contributor: 304
+  pullRequest: 4971
+  issue: 2709
 language:
-  Go: 3759316
+  Go: 3764435
   Nix: 44551
   Shell: 15735
   Mustache: 2706
-totalBytes: 3822308
+totalBytes: 3827427
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 5
-    mergedPR: 58
-    openPR: 29
-    closedIssue: 0
-    openIssue: 15
-    commit: 40
+    mergedPR: 61
+    openPR: 25
+    closedIssue: 1
+    openIssue: 13
+    commit: 44
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 9
-    mergedPR: 130
-    openPR: 42
-    closedIssue: 5
+    mergedPR: 132
+    openPR: 40
+    closedIssue: 6
     openIssue: 24
-    commit: 91
+    commit: 95
   last90d:
-    since: 2026-09-02
+    since: 2026-09-04
     release: 14
-    mergedPR: 188
-    openPR: 55
-    closedIssue: 11
-    openIssue: 32
-    commit: 149
+    mergedPR: 182
+    openPR: 52
+    closedIssue: 12
+    openIssue: 28
+    commit: 153
   last180d:
-    since: 2026-06-04
-    release: 29
-    mergedPR: 406
-    openPR: 80
-    closedIssue: 41
+    since: 2026-06-06
+    release: 28
+    mergedPR: 407
+    openPR: 79
+    closedIssue: 39
     openIssue: 47
-    commit: 310
+    commit: 314
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 45
-    mergedPR: 690
-    openPR: 90
-    closedIssue: 124
+    mergedPR: 693
+    openPR: 89
+    closedIssue: 125
     openIssue: 65
-    commit: 710
+    commit: 714
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 78
-    mergedPR: 1056
-    openPR: 90
+    mergedPR: 1053
+    openPR: 89
     closedIssue: 402
     openIssue: 84
-    commit: 2072
+    commit: 2070
 total:
   release: 191
-  mergedPR: 4168
-  openPR: 90
-  closedIssue: 2595
+  mergedPR: 4171
+  openPR: 89
+  closedIssue: 2596
   openIssue: 113
-  commit: 9377
+  commit: 9384
 ---
 path: /home/runner/.x-repo/github.com/crossplane/crossplane
-collectedAt: 2026-12-01T16:48:15Z
+collectedAt: 2026-12-03T00:27:46Z
 loc:
   Go:
-    code: 93629
-    comments: 17541
-    blanks: 11863
+    code: 93752
+    comments: 17554
+    blanks: 11877
     files: 415
   Yaml:
-    code: 25312
+    code: 25326
     comments: 575
     blanks: 186
     files: 417
@@ -134,9 +134,9 @@ loc:
     blanks: 8
     files: 3
 total:
-  code: 127989
-  comments: 46256
-  blanks: 19586
+  code: 128126
+  comments: 46269
+  blanks: 19600
   files: 963
 ---
 date: "2026-11-30"
