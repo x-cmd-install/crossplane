@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.8` (2026-11-24)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
-- **Stars**: 12,324 · **Forks**: 1,326 · **Open issues**: 2,718 · **Contributors**: 303
+- **Stars**: 12,328 · **Forks**: 1,327 · **Open issues**: 2,718 · **Contributors**: 303
 
 ## Totals (cumulative)
 
-- **Releases**: 191 · **Merged PRs**: 4198 · **Open PRs**: 93 · **Closed issues**: 2601 · **Open issues**: 117 · **Commits**: 9417
+- **Releases**: 191 · **Merged PRs**: 4203 · **Open PRs**: 93 · **Closed issues**: 2601 · **Open issues**: 117 · **Commits**: 9422
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 5 | 62 | 37 | 0 | 17 | 33 |
-| last60d | 2026-10-17 | 9 | 132 | 50 | 4 | 31 | 96 |
-| 90d | 2026-09-17 | 10 | 198 | 60 | 8 | 36 | 158 |
-| last180d | 2026-06-19 | 27 | 386 | 81 | 34 | 50 | 286 |
-| 360d | 2025-12-21 | 45 | 713 | 93 | 125 | 69 | 720 |
-| last720d | 2024-12-26 | 75 | 1066 | 93 | 400 | 89 | 2084 |
+| 30d | 2026-11-17 | 5 | 55 | 37 | 0 | 17 | 36 |
+| last60d | 2026-10-18 | 9 | 137 | 50 | 4 | 31 | 99 |
+| 90d | 2026-09-18 | 10 | 198 | 60 | 8 | 36 | 161 |
+| last180d | 2026-06-20 | 27 | 391 | 81 | 34 | 50 | 289 |
+| 360d | 2025-12-22 | 45 | 717 | 93 | 125 | 69 | 723 |
+| last720d | 2024-12-27 | 75 | 1071 | 93 | 400 | 89 | 2089 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for crossplane lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:03:20Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T11:01:28Z._
