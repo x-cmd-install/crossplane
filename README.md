@@ -14,11 +14,11 @@ x install crossplane
 
 ## Code insight
 
-Total: **120,383** lines of code across **849** files in the top 5 languages.
+Total: **120,409** lines of code across **849** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 93,759 | 17,554 | 11,877 | 415 |
+| Go | 93,785 | 17,559 | 11,880 | 415 |
 | Yaml | 25,326 | 575 | 186 | 417 |
 | Nix | 561 | 810 | 77 | 6 |
 | Protobuf | 383 | 534 | 215 | 4 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.8` (2026-11-24)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 12,328 · **Forks**: 1,327 · **Open issues**: 2,718 · **Contributors**: 303
+- **Stars**: 12,329 · **Forks**: 1,327 · **Open issues**: 2,718 · **Contributors**: 304
 
 ## Totals (cumulative)
 
-- **Releases**: 191 · **Merged PRs**: 4203 · **Open PRs**: 93 · **Closed issues**: 2601 · **Open issues**: 117 · **Commits**: 9422
+- **Releases**: 191 · **Merged PRs**: 4209 · **Open PRs**: 95 · **Closed issues**: 2603 · **Open issues**: 115 · **Commits**: 9426
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 5 | 55 | 37 | 0 | 17 | 36 |
-| last60d | 2026-10-18 | 9 | 137 | 50 | 4 | 31 | 99 |
-| 90d | 2026-09-18 | 10 | 198 | 60 | 8 | 36 | 161 |
-| last180d | 2026-06-20 | 27 | 391 | 81 | 34 | 50 | 289 |
-| 360d | 2025-12-22 | 45 | 717 | 93 | 125 | 69 | 723 |
-| last720d | 2024-12-27 | 75 | 1071 | 93 | 400 | 89 | 2089 |
+| 30d | 2026-11-18 | 5 | 58 | 39 | 0 | 17 | 38 |
+| last60d | 2026-10-19 | 9 | 143 | 52 | 4 | 28 | 101 |
+| 90d | 2026-09-19 | 10 | 203 | 63 | 8 | 36 | 163 |
+| last180d | 2026-06-21 | 27 | 397 | 83 | 35 | 49 | 291 |
+| 360d | 2025-12-23 | 45 | 723 | 95 | 127 | 67 | 725 |
+| last720d | 2024-12-28 | 75 | 1077 | 95 | 402 | 87 | 2092 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for crossplane lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:01:28Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:18:57Z._
