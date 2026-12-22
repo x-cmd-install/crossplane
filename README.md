@@ -14,11 +14,11 @@ x install crossplane
 
 ## Code insight
 
-Total: **120,409** lines of code across **849** files in the top 5 languages.
+Total: **119,411** lines of code across **849** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 93,785 | 17,559 | 11,880 | 415 |
+| Go | 92,787 | 17,559 | 11,879 | 415 |
 | Yaml | 25,326 | 575 | 186 | 417 |
 | Nix | 561 | 810 | 77 | 6 |
 | Protobuf | 383 | 534 | 215 | 4 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.3.8` (2026-11-24)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
-- **Stars**: 12,328 · **Forks**: 1,331 · **Open issues**: 2,720 · **Contributors**: 304
+- **Stars**: 12,329 · **Forks**: 1,333 · **Open issues**: 2,720 · **Contributors**: 305
 
 ## Totals (cumulative)
 
-- **Releases**: 191 · **Merged PRs**: 4211 · **Open PRs**: 103 · **Closed issues**: 2606 · **Open issues**: 114 · **Commits**: 9426
+- **Releases**: 191 · **Merged PRs**: 4213 · **Open PRs**: 106 · **Closed issues**: 2606 · **Open issues**: 114 · **Commits**: 9434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 52 | 43 | 0 | 16 | 29 |
-| last60d | 2026-10-22 | 9 | 129 | 59 | 2 | 30 | 95 |
-| 90d | 2026-09-22 | 10 | 194 | 70 | 7 | 38 | 150 |
-| last180d | 2026-06-24 | 23 | 395 | 91 | 37 | 49 | 277 |
-| 360d | 2025-12-26 | 45 | 725 | 103 | 129 | 66 | 723 |
-| last720d | 2024-12-31 | 75 | 1079 | 103 | 404 | 86 | 2091 |
+| 30d | 2026-11-22 | 4 | 54 | 45 | 0 | 16 | 35 |
+| last60d | 2026-10-23 | 5 | 131 | 62 | 2 | 30 | 101 |
+| 90d | 2026-09-23 | 9 | 196 | 73 | 7 | 38 | 156 |
+| last180d | 2026-06-25 | 23 | 396 | 94 | 37 | 49 | 283 |
+| 360d | 2025-12-27 | 45 | 727 | 106 | 128 | 66 | 729 |
+| last720d | 2025-01-01 | 75 | 1081 | 106 | 404 | 86 | 2098 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for crossplane lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:35:27Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:55:25Z._
